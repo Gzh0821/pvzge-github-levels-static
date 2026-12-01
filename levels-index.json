@@ -407,11 +407,6 @@
       "sha256": "1703b80e5220b50b1e957568c21b2045918a5d0dd66bd3fdb55e817fce637a17"
     },
     {
-      "path": "=Lost Levels=/egypt35.json",
-      "size": 22440,
-      "sha256": "2b25d3f9df79ea69d56020ad4eb24ceb1322f33f089edeaaa603f78d8ec59ebb"
-    },
-    {
       "path": "=Lost Levels=/egypt40.json",
       "size": 11124,
       "sha256": "2d9da9213afd9e4441d64a0d70bfadbb5535b179fd7d3b53a43bb9595fe15849"
@@ -630,6 +625,11 @@
       "path": "=Test Levels=/Ancient Egypt/egypt32.json",
       "size": 14454,
       "sha256": "a65b0c008ab883dbfa3eabebd3dcdde1bd8f92b7e9e66d8196d9bdb17de61e26"
+    },
+    {
+      "path": "=Test Levels=/Ancient Egypt/egypt35.json",
+      "size": 22908,
+      "sha256": "de30f0ff2b3dd6a85ca0374a1e7e3b6b37807341d29502ce3eba34c0f6938230"
     },
     {
       "path": "=Test Levels=/Ancient Egypt/egypt7.json",
