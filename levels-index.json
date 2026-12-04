@@ -1712,6 +1712,11 @@
       "sha256": "f5b92e46e11f45400b755f1bc08f62806e156cd7899737fee6f94c536c479bdd"
     },
     {
+      "path": "CharaPad/Big Trouble Little Zombies.json",
+      "size": 97486,
+      "sha256": "718b5f4be02b48a3f9232919094bf1c95a7b8dd6fe55bf483999868221192041"
+    },
+    {
       "path": "CharaPad/Big Trouble Litttle Skirmish/Big Trouble Litttle Skirmish-1.json",
       "size": 70910,
       "sha256": "1bab546358c7ae7c7f9ff6fbfde28f49644de6ba5a8e531b44c1a18f34a6710f"
@@ -1790,11 +1795,6 @@
       "path": "CharaPad/umbrellaleaf5+.json",
       "size": 29445,
       "sha256": "49b49b9741f6406d9765cc26f6a2bbb8ee4bcef0fdddf8c7cb0365310496dfd7"
-    },
-    {
-      "path": "CharaPad/小僵尸 大麻烦.json",
-      "size": 97486,
-      "sha256": "718b5f4be02b48a3f9232919094bf1c95a7b8dd6fe55bf483999868221192041"
     },
     {
       "path": "CreatorDream/Feature-Based Games/Strategic Relocation.json",
@@ -2420,6 +2420,26 @@
       "path": "Miku/more_armor_zombies1.json",
       "size": 95199,
       "sha256": "384bd4c8bb89faafc0b07abb848a57d455cd3dfc0cdc57085edc63bf3826dc9b"
+    },
+    {
+      "path": "Minvia/fanmade_KONGFU_NormalA.JSON",
+      "size": 44268,
+      "sha256": "0ef551341d080d8ec1a86457cf7063c6cca0447105a1dc1ea339305555fba6ba"
+    },
+    {
+      "path": "Minvia/fanmade_KONGFU_laststandA.JSON",
+      "size": 42732,
+      "sha256": "d282ac5aec8b287d7d06c7e8357734939538572070b53350721e78685bc850a3"
+    },
+    {
+      "path": "Minvia/fanmade_dark30_new.json",
+      "size": 19486,
+      "sha256": "122c7c306e103d87ea9cce573e0a34e0e43789f08d5208bf0fa8a567a75c22d3"
+    },
+    {
+      "path": "Minvia/fanmade_egyptzomboss_new.json",
+      "size": 10235,
+      "sha256": "2165b8f1f626f265770bf267476a5c9a6d0e25b95e9a1fbab02d072b43e186f6"
     },
     {
       "path": "NanGarden/mixed_dangerroom2.json",
@@ -4807,6 +4827,16 @@
       "sha256": "ddc9728cb43b56f0d1a8b7a60e0f70f0a58c9f9be99417d28af1846bd8b2a77a"
     },
     {
+      "path": "spinach/coconutcannon 1.json",
+      "size": 15541,
+      "sha256": "5b1b33658fdf05601708454c7626705e8557236335e3b9a75578e8fe187112cd"
+    },
+    {
+      "path": "spinach/coconutcannon 5 (2).json",
+      "size": 11336,
+      "sha256": "8c6571c98a71e9f87f7fdf620e4f72b9c6dcb93fbe6c85581acc572e0a63091b"
+    },
+    {
       "path": "spinach/eating it #1.json",
       "size": 18174,
       "sha256": "9c351323ffb867dd1ab810c522e0db3453ab12a736faa78cad1933636056489b"
@@ -4817,6 +4847,16 @@
       "sha256": "2d290c208f2ddf620e02fcdad26989d37108c2cadc4ee13b8406a6301f9cb387"
     },
     {
+      "path": "spinach/peach 1.json",
+      "size": 18221,
+      "sha256": "135a5943b4b2524dcc269d997809eae69f5997aab530a8857a946e430815206e"
+    },
+    {
+      "path": "spinach/snapdragon 5.json",
+      "size": 14809,
+      "sha256": "535fcc29a8d1b28212fc727895320f2db7fef63471f653a7391e68d8191fc351"
+    },
+    {
       "path": "spinach/the shining sky #1.json",
       "size": 14239,
       "sha256": "2863e05548b31a65402e601b4c44bcfe1594fd19c075fbd63326328d3c2b4007"
@@ -4825,6 +4865,11 @@
       "path": "spinach/the shovelgate affair #1.json",
       "size": 13347,
       "sha256": "951b8482a25f79178e7228b7503206d1dd3d1e63259bef89fdb7181c12789831"
+    },
+    {
+      "path": "spinach/wild west 91(1).json",
+      "size": 13288,
+      "sha256": "8df5d11502a8107f67c2a47fa8c97ade769509eec4834304615b917261232c1e"
     },
     {
       "path": "ydjddjll/disarm.json",
