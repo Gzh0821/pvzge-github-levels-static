@@ -84,7 +84,7 @@
             ],
             "objclass": "SeedBankProperties",
             "objdata": {
-                "PlantBlackList": [
+                "PlantExcludeList": [
                     "kernelpult",
                     "repeater"
                 ],
