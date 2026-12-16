@@ -1328,8 +1328,8 @@
     },
     {
       "path": "=Test Levels=/Wild West/Vanilla Levels/cowboy23.json",
-      "size": 22032,
-      "sha256": "61625660c835080f952bba41e28c0676128a920d6420d49d508ace56fed32d3a"
+      "size": 22120,
+      "sha256": "d6cc8c2a1d00f991863743c172ae67d4b29e22f9e1c6c3641eb569d2e74d9f7c"
     },
     {
       "path": "=Test Levels=/Wild West/Vanilla Levels/cowboy27.json",
@@ -1348,8 +1348,8 @@
     },
     {
       "path": "=Test Levels=/Wild West/cowboy1.json",
-      "size": 14284,
-      "sha256": "dc459266c3a6a1dd488c7a8348a0d530c1e995b78bfb528d9813bcd914e5b626"
+      "size": 14240,
+      "sha256": "8c4fcef77a42f6f2e40f7a3adb448f9d5485c9bc510eb6a2350e5b3006c3001d"
     },
     {
       "path": "=Test Levels=/Wild West/cowboy10.json",
@@ -1400,6 +1400,11 @@
       "path": "=Test Levels=/Wild West/cowboy2.json",
       "size": 13797,
       "sha256": "3cb24a2f2b1b8dcb5914e8e1a92c4bf4e89290b5732ea8e59541d88886d80b1e"
+    },
+    {
+      "path": "=Test Levels=/Wild West/cowboy20.json",
+      "size": 14174,
+      "sha256": "3d4f11c3ff5ef0b3f52cae39d134a1e6a8291ec8bd3be14b800ae63fd0e20319"
     },
     {
       "path": "=Test Levels=/Wild West/cowboy3.json",
