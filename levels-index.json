@@ -1453,8 +1453,8 @@
     },
     {
       "path": "=Test Levels=/Wild West/cowboy31.json",
-      "size": 13131,
-      "sha256": "098d2e5a5ce497da2dea26cb98ec594b29e427e61da4654c918ce0dd215f15d5"
+      "size": 13234,
+      "sha256": "bd3dfecc21ce7497368f33e9c795ed9976ce199c9b3d7c74d1162b35cf0f56bc"
     },
     {
       "path": "=Test Levels=/Wild West/cowboy4.json",
@@ -3810,11 +3810,6 @@
       "path": "Xiaoyao/Parallel Universe 44/44-9.json",
       "size": 44643,
       "sha256": "475058addc4b894b1e0574dcf38f7b42de401fffc260136309751f80043da385"
-    },
-    {
-      "path": "cowboy25.json",
-      "size": 14764,
-      "sha256": "2f85fb4a394c1376ec0ca59b386f8e507dffa994200e309038e69b8bd2e16268"
     },
     {
       "path": "dadistears/Festivals-10.json",
