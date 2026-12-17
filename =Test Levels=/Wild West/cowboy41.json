@@ -1,17 +1,16 @@
 {
-    "#comment": "Cowboy 30",
+    "#comment": "Cowboy 41",
     "objects": [
         {
             "objclass": "LevelDefinition",
             "objdata": {
                 "Description": "[PLAYERS_TRIP_TO_WEST]",
-                "LevelNumber": 30,
+                "LevelNumber": 41,
                 "Loot": "RTID(DefaultLoot@LevelModules)",
                 "Modules": [
                     "RTID(StandardIntro@LevelModules)",
                     "RTID(DefaultSunDropper@LevelModules)",
                     "RTID(ZombiesDeadWinCon@LevelModules)",
-                    "RTID(WestMowers@LevelModules)",
                     "RTID(CowboyRails@CurrentLevel)",
                     "RTID(SeedBank@CurrentLevel)",
                     "RTID(DefaultZombieWinCondition@LevelModules)",
@@ -97,18 +96,33 @@
             ],
             "objclass": "SeedBankProperties",
             "objdata": {
-                "PlantBlackList": [
-                    "sunflower",
-                    "twinsunflower",
-                    "sunshroom",
-                    "sunbean",
-                    "toadstool",
-                    "goldleaf",
-                    "primalsunflower",
-                    "goldbloom",
-                    "marigold"
+                "PresetPlantList": [
+                    {
+                        "PlantType": "iceburg",
+                        "Level": -1
+                    },
+                    {
+                        "PlantType": "potatomine",
+                        "Level": -1
+                    },
+                    {
+                        "PlantType": "coconutcannon",
+                        "Level": -1
+                    },
+                    {
+                        "PlantType": "lightningreed",
+                        "Level": -1
+                    },
+                    {
+                        "PlantType": "kernelpult",
+                        "Level": -1
+                    },
+                    {
+                        "PlantType": "cherry_bomb",
+                        "Level": -1
+                    }
                 ],
-                "SelectionMethod": "chooser"
+                "SelectionMethod": "preset"
             }
         },
         {
@@ -189,6 +203,10 @@
             ],
             "objclass": "WaveManagerProperties",
             "objdata": {
+                "FlagWaveVeteranOverrideTypes": [
+                    0,
+                    1
+                ],
                 "FlagWaveInterval": 7,
                 "WaveCount": 14,
                 "WaveSpendingPointIncrement": 50,
@@ -298,7 +316,7 @@
                 "Zombies": [
                     {
                         "Row": "3",
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
                     },
                     {
                         "Row": "4",
@@ -319,9 +337,9 @@
                     1,
                     1,
                     1,
-                    1,
-                    1,
-                    1
+                    0,
+                    0,
+                    0
                 ],
                 "Zombies": [
                     {
@@ -398,8 +416,8 @@
                     1,
                     1,
                     1,
-                    1,
-                    1
+                    0,
+                    0
                 ],
                 "Zombies": [
                     {
@@ -504,7 +522,7 @@
                     },
                     {
                         "Row": "4",
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
                     },
                     {
                         "Row": "5",
@@ -580,7 +598,7 @@
                     },
                     {
                         "Row": "5",
-                        "Type": "RTID(west_bull@ZombieTypes)"
+                        "Type": "RTID(west_bull_veteran@ZombieTypes)"
                     },
                     {
                         "Row": "2",
@@ -638,7 +656,7 @@
                     },
                     {
                         "Row": "5",
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor4@ZombieTypes)"
                     }
                 ]
             }
@@ -656,8 +674,8 @@
                     1,
                     1,
                     1,
-                    1,
-                    1
+                    0,
+                    0
                 ],
                 "Zombies": [
                     {
@@ -682,7 +700,7 @@
                     },
                     {
                         "Row": "1",
-                        "Type": "RTID(west_bull@ZombieTypes)"
+                        "Type": "RTID(west_bull_veteran@ZombieTypes)"
                     },
                     {
                         "Row": "2",
@@ -690,7 +708,7 @@
                     },
                     {
                         "Row": "3",
-                        "Type": "RTID(west_bull@ZombieTypes)"
+                        "Type": "RTID(west_bull_veteran@ZombieTypes)"
                     },
                     {
                         "Row": "4",
