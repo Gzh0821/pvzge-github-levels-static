@@ -303,8 +303,8 @@
             ],
             "objclass": "WaveManagerProperties",
             "objdata": {
-                "FlagWaveInterval": 3,
-                "WaveCount": 9,
+                "FlagWaveInterval": 8,
+                "WaveCount": 8,
                 "WaveSpendingPointIncrement": 50,
                 "WaveSpendingPoints": 100,
                 "Waves": [
@@ -333,10 +333,6 @@
                     ],
                     [
                         "RTID(Wave8@CurrentLevel)"
-                    ],
-                    [
-                        "RTID(Wave9@CurrentLevel)",
-                        "RTID(Wave9Tutorial@CurrentLevel)"
                     ]
                 ]
             }

@@ -320,7 +320,7 @@
                 "Zombies": [
                     {
                         "Row": "2",
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -366,7 +366,7 @@
                     },
                     {
                         "Row": "4",
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -402,7 +402,7 @@
                     },
                     {
                         "Row": "5",
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -431,19 +431,19 @@
                         "Type": "RTID(cowboy_armor1@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(poncho_plate@ZombieTypes)"
+                        "Type": "RTID(poncho_no_plate@ZombieTypes)"
                     },
                     {
                         "Type": "RTID(poncho_no_plate@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -460,11 +460,11 @@
                         "Type": "RTID(cowboy_armor2@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
                         "Row": "4",
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
                     },
                     {
                         "Row": "3",
@@ -506,10 +506,10 @@
                         "Type": "RTID(poncho_no_plate@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -535,20 +535,20 @@
                     },
                     {
                         "Row": "1",
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
                         "Row": "3",
                         "Type": "RTID(poncho_no_plate@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
                         "Row": "3",
@@ -588,7 +588,7 @@
                     },
                     {
                         "Row": "4",
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
                     },
                     {
                         "Row": "5",
@@ -596,11 +596,11 @@
                     },
                     {
                         "Row": "5",
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
                         "Row": "1",
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
@@ -635,22 +635,22 @@
                         "Type": "RTID(cowboy_armor2@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(cowboy_armor2@ZombieTypes)"
+                        "Type": "RTID(cowboy_armor1@ZombieTypes)"
                     },
                     {
                         "Type": "RTID(piano@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     },
                     {
-                        "Type": "RTID(prospector@ZombieTypes)"
+                        "Type": "RTID(cowboy@ZombieTypes)"
                     }
                 ]
             }
